@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>Zaymira Modest</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+    <h1>Zaymira Modest</h1>
+    <nav>
+        <a href="#">Accueil</a>
+        <a href="#collection">Produits</a>
+        <a href="#contact">Contact</a>
+    </nav>
+</header>
+
+<!-- HERO -->
+<section class="hero">
+    <h2>Collection Abayas & Modest Fashion</h2>
+    <p>Élégance, pudeur et modernité réunies dans chaque pièce.</p>
+</section>
+
+<!-- PRODUITS -->
+<section id="collection" class="collection">
+    <h2>Nos Abayas</h2>
+
+    <div class="cards">
+
+        <div class="card">
+            <img src="sultana.jpg">
+            <h3>Sultana </h3>
+            <p>Un modèle intemporel et raffiné</p>
+            <p class="prix">85 000 FCFA</p>
+            <button onclick="addToCart('Sultana', 85000)">Ajouter au panier</button>
+        </div>
+
+        <div class="card">
+            <img src="serenity.jpg">
+            <h3>serenity</h3>
+            <p>Style moderne et confortable</p>
+            <p class="prix">90 000 FCFA</p>
+            <button onclick="addToCart('serenity', 90000)">Ajouter au panier</button>
+        </div>
+
+        <div class="card">
+            <img src="elegancy.jpg">
+            <h3>Élégancy</h3>
+            <p>Parfaite pour les occasions</p>
+            <p class="prix">95 000 FCFA</p>
+            <button onclick="addToCart('Élégancy', 95000)">Ajouter au panier</button>
+        </div>
+
+        <div class="card">
+            <img src="hayra 1.jpg">
+            <h3>hayra</h3>
+            <p>Design minimaliste et chic</p>
+            <p class="prix">80 000 FCFA</p>
+            <button onclick="addToCart('hayra', 80000)">Ajouter au panier</button>
+        </div>
+
+    </div>
+</section>
+
+<!-- PRODUIT VEDETTE -->
+<section class="vedette">
+    <h2>Produit Vedette</h2>
+    <img src="sultana.jpg">
+    <h3>Sultana </h3>
+    <p>Une pièce emblématique de Zaymira Modest alliant élégance et prestige.</p>
+    <p class="prix">85 000 FCFA</p>
+    <button onclick="addToCart('Sultana', 85000)">Ajouter au panier</button>
+</section>
+
+<!-- CONTACT -->
+<section id="contact" class="contact">
+    <h2>Contact</h2>
+    <p>Email : contact@zaymira.com</p>
+</section>
+
+<footer>
+    <p>© 2026 Zaymira Modest</p>
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
